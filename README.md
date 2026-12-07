@@ -1,17 +1,3 @@
-# DevOps Principles and Practices – Laboratory (BTSE531)
-
-![AWS EC2](https://img.shields.io/badge/AWS-EC2-orange?logo=amazonaws)
-![Git](https://img.shields.io/badge/Git-GitHub-black?logo=github)
-![Docker](https://img.shields.io/badge/Docker-containers-2496ED?logo=docker&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-automation-EE0000?logo=ansible&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Amazon%20Linux%202023-FCC624?logo=linux&logoColor=black)
-
-Lab manual and step-by-step guides for the ten DevOps experiments of **BTSE531**, all performed on **AWS EC2** (Amazon Linux).
-
-> **S-VYASA Deemed to be University**
-> School of Advanced Studies, Rajarajeshwari Nagar, Bengaluru – 560059
-
----
 
 ## Table of Contents
 
